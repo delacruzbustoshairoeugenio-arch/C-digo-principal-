@@ -801,6 +801,26 @@ header {
         <!-- --- CARRUSEL PRINCIPAL --- -->
         <div class="carousel-container">
             <div class="carousel-slides" id="carousel">
+                      <!-- Slide 1 -->
+                <div class="carousel-slide">
+                    <img src="https://image.tmdb.org/t/p/w1280/7AR96ezCWtGnnZPXnj7msL7KI8q.jpg" alt="Destinado a amarte" decoding="async">
+                    <div class="slide-info-container">
+                        <h1 class="slide-title">Destinado a amerte</h1>
+                        <p class="slide-subtitle">2024 • 14 episodios <span>PG-17</span></p>
+                        <p class="slide-cast">Ficción • Romance, Drama</p>
+                        <button class="play-btn" onclick="window.location.href='go:s216'; addToHistory('Destinado a amarte', 'https://image.tmdb.org/t/p/w500/AnPA9RGjM10QaUOnO6XRdLhbSbC.jpg', 'Serie', 'Ver mas','go:s216')">▶Reproducir</button>
+                    </div>
+                 </div>
+                      <!-- Slide 0.1 -->
+                <div class="carousel-slide">
+                    <img src="https://image.tmdb.org/t/p/w1280/gWedDgBsZkuOho2qe3q2sTQmbpO.jpg" alt="Un trabajo maldito" decoding="async">
+                    <div class="slide-info-container">
+                        <h1 class="slide-title">Un trabajo maldito</h1>
+                        <p class="slide-subtitle">2017 • 20 episodios <span>PG-18</span></p>
+                        <p class="slide-cast">corea •suspenso, Drama</p>
+                        <button class="play-btn" onclick="window.location.href='go:s215'; addToHistory('Un trabajo maldito', 'https://image.tmdb.org/t/p/w500/vxXNPQjCZkdTWmXZEkgxVVrftex.jpg', 'Serie', 'Ver mas','go:s215')">▶Reproducir</button>
+                    </div>                                                     
+                </div>           
                       <!-- Slide 0.2 -->
                 <div class="carousel-slide">
                     <img src="https://image.tmdb.org/t/p/w1280/pSsJ2qQypNVzLNYKV6ixORDW7kM.jpg" alt="Un romance unico" decoding="async">
@@ -880,27 +900,7 @@ header {
                         <p class="slide-cast">corea • Drama, Romance</p>
                         <button class="play-btn" onclick="window.location.href='go:s208'; addToHistory('Amor disfrazado', 'https://image.tmdb.org/t/p/w500/rElWNrEbdYyPg1opWTtNiYm3ut5.jpg', 'Serie', 'Ver mas','go:s208')">▶Reproducir</button>
                     </div>
-                </div>
-                      <!-- Slide 1 -->
-                <div class="carousel-slide">
-                    <img src="https://image.tmdb.org/t/p/w1280/xMgfvjhKwuFTyoXNpa8UVV74rek.jpg" alt="El sabor de lo nuestro" decoding="async">
-                    <div class="slide-info-container">
-                        <h1 class="slide-title">El sabor de lo nuestro</h1>
-                        <p class="slide-subtitle">2024 • 14 episodios <span>PG-17</span></p>
-                        <p class="slide-cast">Ficción • Romance, Drama</p>
-                        <button class="play-btn" onclick="window.location.href='go:s207'; addToHistory('El sabor de lo nuestro', 'https://image.tmdb.org/t/p/w500/xp9e0zrah20bhIpRhLD4YsVGzyd.jpg', 'Serie', 'Ver mas','go:s207')">▶Reproducir</button>
-                    </div>
-                 </div>
-                      <!-- Slide 0.1 -->
-                <div class="carousel-slide">
-                    <img src="https://image.tmdb.org/t/p/w1280/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg" alt="100 dias de engaño" decoding="async">
-                    <div class="slide-info-container">
-                        <h1 class="slide-title">100 dias de engaño</h1>
-                        <p class="slide-subtitle">2017 • 20 episodios <span>PG-18</span></p>
-                        <p class="slide-cast">corea •suspenso, Drama</p>
-                        <button class="play-btn" onclick="window.location.href='go:s206'; addToHistory('100 dias de engaño', 'https://image.tmdb.org/t/p/w500/wf7l8ZfGGkOKcQGF3Htt5DDhBxD.jpg', 'Serie', 'Ver mas','go:s206')">▶Reproducir</button>
-                    </div>                                                     
-                </div>                                                                                                                          
+                </div>                                                                                                               
             </div>
             <!-- Contenedor de puntos del carrusel -->
             <div class="carousel-dots" id="carouselDots"></div>
@@ -921,6 +921,16 @@ header {
     <h2 class="seccion-titulo-estilo">Recien agregadas</h2>
     <p>Último contenido agregado</p>
     <div class="peliculas-container">
+     <div class="pelicula" onclick="window.location.href='go:s215'; addToHistory('Un trabajo maldito', 'https://image.tmdb.org/t/p/w500/vxXNPQjCZkdTWmXZEkgxVVrftex.jpg', 'Serie', 'Ver más', 'go:s215')">
+            <span class="pelicula-year">2026</span>
+            <img src="https://image.tmdb.org/t/p/w500/vxXNPQjCZkdTWmXZEkgxVVrftex.jpg" alt="Un trabajo maldito">
+            <h3>Un trabajo maldito</h3>
+        </div>
+    <div class="pelicula" onclick="window.location.href='go:s216'; addToHistory('Destinado a amarte', 'https://image.tmdb.org/t/p/w500/AnPA9RGjM10QaUOnO6XRdLhbSbC.jpg', 'Serie', 'Ver más', 'go:s216')">
+            <span class="pelicula-year">2014</span>
+            <img src="https://image.tmdb.org/t/p/w500/AnPA9RGjM10QaUOnO6XRdLhbSbC.jpg" alt="Destinado a amarte">
+            <h3>Destinado a amrte</h3>
+        </div>
     <div class="pelicula" onclick="window.location.href='go:s214'; addToHistory('Francesca, mi compañera de al lado', 'https://image.tmdb.org/t/p/w500/sAds5i0s8SUTWb0uoL7zWOTvEc2.jpg', 'Serie', 'Ver más', 'go:s214')">
             <span class="pelicula-year">2026</span>
             <img src="https://image.tmdb.org/t/p/w500/sAds5i0s8SUTWb0uoL7zWOTvEc2.jpg" alt="Francesca, mi compañera de al lado">
@@ -1330,16 +1340,6 @@ header {
             <span class="pelicula-year">2026</span>
             <img src="https://image.tmdb.org/t/p/w500/6AsTEQ8w1En6mImS87YTLoQS7uD.jpg" alt="un romance unico">
             <h3>Un romance unico</h3>
-        </div>
-    <div class="pelicula" onclick="window.location.href='go:s209'; addToHistory('Minami una abogada extraordinaria', 'https://image.tmdb.org/t/p/w500/ax4KpZOjZ59hp6IjYNOfJMAYge0.jpg', 'Serie', 'Ver más', 'go:s209')">
-            <span class="pelicula-year">2026</span>
-            <img src="https://image.tmdb.org/t/p/w500/ax4KpZOjZ59hp6IjYNOfJMAYge0.jpg" alt="Minami una abogada extraordinaria">
-            <h3>Minami una abogada extraordinaria</h3>
-        </div>
-     <div class="pelicula" onclick="window.location.href='go:s203'; addToHistory('Temporada de amor', 'https://image.tmdb.org/t/p/w500/qzH80C1YNzucLsVJfW23RxvX9vS.jpg', 'Serie', 'Ver más', 'go:s203')">
-            <span class="pelicula-year">2026</span>
-            <img src="https://image.tmdb.org/t/p/w500/qzH80C1YNzucLsVJfW23RxvX9vS.jpg" alt="Temporada de amor">
-            <h3>Temporada de amor</h3>
         </div>
     </div>
 </section>
@@ -1861,6 +1861,16 @@ narra la historia de Sun Tae-hyung y Woo Hyun-jin, dos jóvenes parientes polít
     <h2 class="seccion-titulo-estilo">Romance•suspenso</h2>
     <p>Último contenido agregado</p>
     <div class="peliculas-container">
+     <div class="pelicula" onclick="window.location.href='go:s209'; addToHistory('Minami una abogada extraordinaria', 'https://image.tmdb.org/t/p/w500/ax4KpZOjZ59hp6IjYNOfJMAYge0.jpg', 'Serie', 'Ver más', 'go:s209')">
+            <span class="pelicula-year">2026</span>
+            <img src="https://image.tmdb.org/t/p/w500/ax4KpZOjZ59hp6IjYNOfJMAYge0.jpg" alt="Minami una abogada extraordinaria">
+            <h3>Minami una abogada extraordinaria</h3>
+        </div>
+     <div class="pelicula" onclick="window.location.href='go:s203'; addToHistory('Temporada de amor', 'https://image.tmdb.org/t/p/w500/qzH80C1YNzucLsVJfW23RxvX9vS.jpg', 'Serie', 'Ver más', 'go:s203')">
+            <span class="pelicula-year">2026</span>
+            <img src="https://image.tmdb.org/t/p/w500/qzH80C1YNzucLsVJfW23RxvX9vS.jpg" alt="Temporada de amor">
+            <h3>Temporada de amor</h3>
+        </div>
     <div class="pelicula" onclick="window.location.href='go:s206'; addToHistory('100 dias de engaño', 'https://image.tmdb.org/t/p/w500/wf7l8ZfGGkOKcQGF3Htt5DDhBxD.jpg', 'Serie', 'Ver más', 'go:s206')">
             <span class="pelicula-year">2026</span>
             <img src="https://image.tmdb.org/t/p/w500/wf7l8ZfGGkOKcQGF3Htt5DDhBxD.jpg" alt="100 dias de engaño">
