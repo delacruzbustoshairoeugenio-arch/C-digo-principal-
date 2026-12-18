@@ -2776,6 +2776,16 @@ narra la historia de Sun Tae-hyung y Woo Hyun-jin, dos jóvenes parientes polít
     </div>
 </div>
 <style>
+    .pelicula-year.badge-rojo {
+    background-color: rgba(229, 9, 20, 0.92);
+    color: #ffffff;
+}
+
+.pelicula-year.badge-verde {
+    background-color: rgba(22, 163, 74, 0.92);
+    color: #ffffff;
+}
+
     #playtv-snow-layer {
     position: fixed;
     inset: 0;
@@ -3014,6 +3024,36 @@ narra la historia de Sun Tae-hyung y Woo Hyun-jin, dos jóvenes parientes polít
     .comment-input-box input { flex: 1; background: #222; border: 1px solid #444; padding: 8px; color: #fff; border-radius: 4px; outline: none; }
 </style>
 <script>
+    function intercalarColoresFechas() {
+    // Busca contenedores de filas o secciones que tengan etiquetas .pelicula-year
+    const filas = document.querySelectorAll('.peliculas-container, .ultimas-peliculas, .series-mas-vistas, .popular, section, .row');
+    const filasProcesadas = new Set();
+    let indiceFila = 0;
+
+    filas.forEach((fila) => {
+        const badges = fila.querySelectorAll('.pelicula-year');
+        if (!badges.length) return;
+
+        // Evita contar dos veces un contenedor anidado dentro de otro con los mismos badges
+        const clave = Array.from(badges).map((_, i) => i).join('-') + '-' + badges.length;
+        if (filasProcesadas.has(clave) && fila.matches('.ultimas-peliculas, .series-mas-vistas, .popular, section')) {
+            return;
+        }
+        filasProcesadas.add(clave);
+
+        const filaEmpiezaVerde = indiceFila % 2 === 1; // 0: impar (empieza rojo), 1: par (empieza verde)
+
+        badges.forEach((badge, idx) => {
+            badge.classList.remove('badge-rojo', 'badge-verde');
+            const usarVerde = filaEmpiezaVerde ? (idx % 2 === 0) : (idx % 2 === 1);
+            badge.classList.add(usarVerde ? 'badge-verde' : 'badge-rojo');
+        });
+
+        indiceFila++;
+    });
+}
+
+document.addEventListener('DOMContentLoaded', intercalarColoresFechas);
     function iniciarNieveNavidena() {
     const snowLayer = document.getElementById('playtv-snow-layer');
     if (!snowLayer || snowLayer.dataset.initialized === 'true') return;
